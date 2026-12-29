@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.mjs text eol=crlf
+package.json text eol=crlf
+# Preserve the tested desktop entry byte-for-byte, including raw downloads.
+/plugin.js -text diff whitespace=cr-at-eol

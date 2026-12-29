@@ -1,0 +1,14 @@
+{
+  "name": "better-session-panel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hermes Desktop 普通发送后自动追加置顶，保留已有置顶顺序",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules --test tests/*.test.mjs",
+    "check": "node --check plugin.js && node --experimental-vm-modules scripts/check-files.mjs"
+  }
+}
